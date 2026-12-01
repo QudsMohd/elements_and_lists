@@ -15,3 +15,22 @@ const courses = [
 ];
 
 // your code
+
+const grid = document.getElementById("grid");
+grid.textContent = "";
+
+courses.forEach((course) => {
+  const elem = document.createElement("div");
+  elem.classList.add("card");
+
+  const h3 = document.createElement("h3");
+  h3.textContent = `${course.title}`;
+
+  const p = document.createElement("p");
+  p.textContent = `${course.lessons}`;
+
+  elem.append(h3,p);
+  grid.append(elem);
+
+
+})

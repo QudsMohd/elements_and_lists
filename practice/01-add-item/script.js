@@ -8,3 +8,8 @@
 // The list shows Apple, Banana, Mango.
 
 // your code
+const list = document.getElementById('list');
+
+const elem = document.createElement("li");
+elem.textContent= "Mango";
+list.append(elem);

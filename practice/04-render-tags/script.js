@@ -15,3 +15,29 @@ const projects = [
 ];
 
 // your code
+const grid = document.getElementById("grid");
+grid.textContent = "";
+
+
+projects.forEach((project) => {
+  const elem = document.createElement("div");
+  elem.classList.add("card");
+
+  const h3 = document.createElement("h3");
+  h3.textContent = `${project.title}`;
+  elem.append(h3);
+  project.tags.forEach((tag) => {
+    const spann = document.createElement("span");
+    spann.textContent = tag;
+    spann.classList.add("tag");
+    elem.append(spann);
+  });
+
+  const link = document.createElement("a");
+  link.href = project.url;
+  link.textContent = "Open";
+  elem.append(link);
+
+  grid.append(elem);
+
+})
